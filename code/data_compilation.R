@@ -571,7 +571,6 @@ run_comparison = function(data, name) {
   # S1: no controls (main estimate)
   # S2: + demographics (check if main estimate is sensitive to controls)
   # S3: + demographics + FY22 spending level (allows schools with unusual FY22 spending to revert toward the mean; check if main estimate is sensitive to controls)
-  # robustness check of S1
   # S4: fixed bandwidths 4, 7, 10
   specs = bind_rows(
     rd_est(data, "ppe_total_change", label = "S1 main"),
